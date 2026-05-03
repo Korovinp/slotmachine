@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Для внешнего хранилища -->
+    <external-path
+        name="external_files"
+        path="." />
+
+    <!-- Для внутреннего хранилища приложения -->
+    <files-path
+        name="files"
+        path="." />
+
+    <!-- Для кэша -->
+    <cache-path
+        name="cache"
+        path="." />
+
+    <!-- Для внешнего хранилища, специфичного для приложения -->
+    <external-files-path
+        name="external_files_path"
+        path="." />
+
+    <!-- Для внешнего кэша -->
+    <external-cache-path
+        name="external_cache"
+        path="." />
+</paths>

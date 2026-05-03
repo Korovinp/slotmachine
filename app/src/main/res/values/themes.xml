@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Базовая тема приложения -->
+    <style name="Base.Theme.Slotmachine" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">#FF9800</item>
+        <item name="colorPrimaryDark">#F57C00</item>
+        <item name="colorAccent">#4CAF50</item>
+    </style>
+
+    <!-- Основная тема приложения -->
+    <style name="Theme.Slotmachine" parent="Base.Theme.Slotmachine" />
+
+    <!-- Тема без ActionBar (если понадобится) -->
+    <style name="Theme.Slotmachine.NoActionBar" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#FF9800</item>
+        <item name="colorPrimaryDark">#F57C00</item>
+        <item name="colorAccent">#4CAF50</item>
+    </style>
+</resources>
